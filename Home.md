@@ -2,7 +2,6 @@ libcdirectory is a library for cross-platform C directory functions.
 
 Project information:
 
-
 * Status: experimental
 * Licence: LGPLv3+
 
